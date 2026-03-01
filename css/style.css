@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navigation-container {
+    display: flex;
+    background: #333;
+    gap: 20px;
+    list-style-type: none;
+    color: #fff;
+    align-items: center;
+}
+
+.navigation-container .help-item {
+    margin-left: auto;
+    background-color: #04AA6D;
+    padding: 14px 10px;
+}
+
+.navigation-container li:hover {
+    background-color: #ddd;
+    color: black;
+    cursor: pointer;
+    padding: 14px 10px;
+}
+
+.home-item {
+    margin-left: 10px;
+}
+
+.home-item:hover {
+    margin-left: 0px;
+}
